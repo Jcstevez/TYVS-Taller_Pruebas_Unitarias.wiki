@@ -6,7 +6,8 @@ Ejecutado con `mvn clean verify`.
 - `edu.unisabana.tyvs.domain.service` (donde vive `Registry`, la lógica de negocio): **100%**
 - `edu.unisabana.tyvs.domain.model` (Person, Gender, RegisterResult): **93%**
 
-*(Pega aquí la captura del reporte `target/site/jacoco/index.html`)*
+<img width="1919" height="528" alt="image" src="https://github.com/user-attachments/assets/2fccde99-3751-42ea-8c31-7cc5d1049af4" />
+
 
 Ambos porcentajes superan ampliamente el umbral del 80% exigido por la rúbrica.
 
@@ -18,7 +19,7 @@ Ejecutado con `mvn test-compile org.pitest:pitest-maven:mutationCoverage`.
 - `edu.unisabana.tyvs.domain.service`: **100%** (18/18 mutantes eliminados)
 - `edu.unisabana.tyvs.domain.model`: **67%** (4/6 mutantes eliminados)
 
-*(Pega aquí la captura del reporte `target/pit-reports/index.html`)*
+<img width="1919" height="511" alt="image" src="https://github.com/user-attachments/assets/74d59712-db4b-426c-8b29-37a05820ba0e" />
 
 ### Mutante analizado
 
